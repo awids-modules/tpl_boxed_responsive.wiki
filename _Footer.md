@@ -1,1 +1,1 @@
-Diskussionen, Fragen und alles rund ums Template kann im [modified-Forum](https://www.modified-shop.org/forum/index.php?topic=41810.0) besprochen werden.
+Diskussionen, Fragen und alles weitere bitte im [modified-Forum](https://www.modified-shop.org/forum/index.php?topic=41810.0) starten/zur Sprache bringen.
