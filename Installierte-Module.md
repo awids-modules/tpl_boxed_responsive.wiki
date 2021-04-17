@@ -1,4 +1,4 @@
-## Folgende Module habe ich bereits ins Template integriert und mit dem TPLManager verknüpft:
+## Folgende Module sind bereits ins Template integriert und mit dem TPLManager verknüpft:
 
 ### Ab Template-Version 1.0.0
 
